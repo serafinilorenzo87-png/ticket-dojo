@@ -87,6 +87,9 @@ Requirements: Windows 10 or 11 (64-bit).
 
 Questions or feedback? Write to **ticketdojo.exemplary783@passmail.net**.
 
+This is an alias I created just for Ticket Dojo, so that my personal address does not end up all
+over the web. Mail sent to it reaches me directly.
+
 ---
 
 <p align="center">Created by <b>Lorenzo Serafini</b> · © 2026 · All rights reserved, see <a href="LICENSE">LICENSE</a>.</p>
